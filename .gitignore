@@ -1,0 +1,22 @@
+# 커널 모듈 빌드 산출물
+driver/*.ko
+driver/*.o
+driver/*.mod
+driver/*.mod.c
+driver/*.mod.o
+driver/.*.cmd
+driver/modules.order
+driver/Module.symvers
+
+# 컴파일된 유저 앱 바이너리
+app/vipctl
+app/vipctl_dma
+
+# 테스트용 대용량 RAW 파일 (ffmpeg으로 재생성 가능)
+host/*.raw
+guest/test.raw
+
+# 개인 설정 및 문서
+.claude/
+docs/blog/
+docs/작업지시서.md
